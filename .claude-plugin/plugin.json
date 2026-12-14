@@ -5,7 +5,7 @@
   "description": "Your CookVerse cookbook in Claude: find and cook from the recipes you saved, save new ones from a link, plan your week of meals, make the grocery list and send it to your Kroger cart.",
   "author": {
     "name": "Food Tales LLC",
-    "email": "support@foodtalesllc.com",
+    "email": "cookverse.support@foodtalesllc.com",
     "url": "https://cookverse.ai"
   },
   "homepage": "https://cookverse.ai/assistants",

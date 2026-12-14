@@ -46,7 +46,7 @@ More: https://cookverse.ai/assistants
 
 ## Support
 
-support@foodtalesllc.com · https://cookverse.ai/support
+cookverse.support@foodtalesllc.com · https://cookverse.ai/support
 
 ## License
 
