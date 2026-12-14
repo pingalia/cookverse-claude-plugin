@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cookverse": {
+      "type": "http",
+      "url": "https://mcp.cookverse.ai/mcp"
+    }
+  }
+}

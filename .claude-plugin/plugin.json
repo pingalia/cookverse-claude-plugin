@@ -1,0 +1,20 @@
+{
+  "name": "cookverse",
+  "displayName": "CookVerse",
+  "version": "1.0.0",
+  "description": "Your CookVerse cookbook in Claude: find and cook from the recipes you saved, save new ones from a link, plan your week of meals, make the grocery list and send it to your Kroger cart.",
+  "author": {
+    "name": "Food Tales LLC",
+    "email": "support@foodtalesllc.com",
+    "url": "https://cookverse.ai"
+  },
+  "homepage": "https://cookverse.ai/assistants",
+  "repository": "https://github.com/pingalia/cookverse-claude-plugin",
+  "license": "MIT",
+  "keywords": ["recipes", "cookbook", "meal-planning", "grocery-list", "cooking"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://cookverse.ai/assistants",
+  "supportUrl": "https://cookverse.ai/support",
+  "privacyPolicyUrl": "https://cookverse.ai/privacy",
+  "termsOfServiceUrl": "https://cookverse.ai/terms"
+}
