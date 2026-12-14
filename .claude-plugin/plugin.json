@@ -2,7 +2,7 @@
   "name": "cookverse",
   "displayName": "CookVerse",
   "version": "1.0.0",
-  "description": "Your CookVerse cookbook in Claude: find and cook from the recipes you saved, save new ones from a link, plan your week of meals, make the grocery list and send it to your Kroger cart.",
+  "description": "Your CookVerse cookbook in Claude: find and cook from the recipes you saved, save new ones from a link, plan your week of meals, make the grocery list and send it to your Kroger or Walmart cart.",
   "author": {
     "name": "Food Tales LLC",
     "email": "cookverse.support@foodtalesllc.com",

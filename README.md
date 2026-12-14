@@ -13,6 +13,7 @@ things people do most.
 | `find-in-my-cookbook` | "What can I make tonight with chicken and spinach?" · "Show me that paneer reel I saved, for 4 people" |
 | `plan-my-week` | "Plan five quick dinners for two this week, more fish" · "Make the grocery list for it" |
 | `send-to-kroger` | "Send my grocery list to my Kroger cart" |
+| `send-to-walmart` | "Make a Walmart cart for this list" |
 
 ## Tools
 
@@ -23,6 +24,8 @@ things people do most.
 - `make_my_grocery_list`: one list for a plan or chosen recipes, grouped by aisle (read-only)
 - `send_my_list_to_kroger`: add the list to your own Kroger cart, only when you ask. Nothing is bought;
   you check out on Kroger.
+- `send_my_list_to_walmart`: turn the list into one Walmart add-to-cart link, only when you ask. Opening
+  it fills your own Walmart cart; you check out on Walmart.
 
 ## Getting started
 
@@ -36,7 +39,7 @@ More: https://cookverse.ai/assistants
 
 ## Safety and privacy
 
-- Claude only saves a recipe, plans a week or sends a list to Kroger when you ask.
+- Claude only saves a recipe, plans a week or sends a list to Kroger or Walmart when you ask.
 - Every saved recipe keeps the creator's credit and a link back to the original post.
 - Allergen and diet matches come from ingredient names and saved tags. They are not a guarantee; check
   labels for anyone with a severe allergy.
