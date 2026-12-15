@@ -51,6 +51,20 @@ More: https://cookverse.ai/assistants
 
 cookverse.support@foodtalesllc.com · https://cookverse.ai/support
 
+## Store links and commissions
+
+CookVerse does **not** earn a commission on anything you buy. It is not enrolled in any store's
+affiliate program, and no result carries affiliate tracking.
+
+- **Walmart:** the cart link uses Walmart's own add-to-cart address (`affil.walmart.com/cart/addToCart`),
+  which is the address Walmart provides for adding items to a cart. It carries no CookVerse publisher
+  ID or tracking, so CookVerse earns nothing from it.
+- **Kroger:** items are added to your own Kroger cart through Kroger's API. No commission.
+- CookVerse adds no promotions or sponsored products to results.
+
+If this ever changes, the tool result will say so (`affiliate_link: true`), the assistant will tell you,
+and this section will be updated before it happens.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

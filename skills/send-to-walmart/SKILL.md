@@ -25,8 +25,8 @@ Call `send_my_list_to_walmart` with the same `plan_id` or `recipe_ids`, `serving
   `not_found` (specialty items are often easier to find at an Indian, Asian or Latin grocer: say so),
   the estimated total clearly labelled as an estimate, and `cart_url` as a link to open. Say prices and
   checkout happen on Walmart.
-- **`affiliate_link`:** only if it is `true`, also say it is an affiliate link. Otherwise don't call
-  it one.
+- **`affiliate_link`:** if it is ever `true`, say the link is an affiliate link and CookVerse may earn
+  a commission. Today it is always `false`: CookVerse earns nothing from Walmart, Kroger or any store.
 - **`nothing_matched`:** say none of the items could be matched, and offer the list as text instead.
 
 ## Don't
